@@ -1,4 +1,4 @@
-Maitainers: [Naishadh Parmar](https://github.com/naishadhparmar)
+Maintainers: [Naishadh Parmar](https://github.com/naishadhparmar)
 
 ## Package `vision_layer/buoy_processing`
 
